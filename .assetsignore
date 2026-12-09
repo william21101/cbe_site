@@ -1,0 +1,12 @@
+.git
+.github
+.gitignore
+.assetsignore
+.cloudflare
+.DS_Store
+**/.DS_Store
+CNAME
+cloudflare.config.ts
+package.json
+package-lock.json
+node_modules
